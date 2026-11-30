@@ -8,6 +8,7 @@ authors:
 date-released: "2026-11-09"
 version: "2026-11-09"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24678859"
 url: "https://iqmeter.cloud/en/traps/"
 keywords:
   - IQ test
