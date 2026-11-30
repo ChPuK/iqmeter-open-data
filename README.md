@@ -39,7 +39,7 @@ The headline: twelve classic puzzles that only **16–40%** of test-takers solve
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit “IQMeter (iqmeter.cloud)” with a link. Citation details are in `CITATION.cff`.
 
-Mirrors: [GitHub](https://github.com/ChPuK/iqmeter-open-data) · [Hugging Face](https://huggingface.co/datasets/ChPuK/iqmeter-traps).
+Mirrors: [GitHub](https://github.com/ChPuK/iqmeter-open-data) · [Hugging Face](https://huggingface.co/datasets/ChPuK/iqmeter-traps) · [Kaggle](https://www.kaggle.com/datasets/ichpuk/iqmeter-12-puzzles-most-people-get-wrong) · [Zenodo](https://doi.org/10.5281/zenodo.24678859) (DOI 10.5281/zenodo.24678859).
 
 Contact: support@iqmeter.cloud
 
